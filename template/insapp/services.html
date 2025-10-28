@@ -1,0 +1,30 @@
+{% extends 'insapp/base.html' %}
+{% block b1 %}
+<h1>Services Page</h1>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Course_id</th>
+            <th>Course_name</th>
+            <th>Course_start_date</th>
+            <th>Course_duration</th>
+            <th>Course_fee</th>
+            <th>Course_timings</th>
+            <th>Faculty_name</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for c in cd %}
+        <tr>
+            <td>{{ c.course_id }}</td>
+            <td>{{ c.course_name }}</td>
+            <td>{{ c.course_start_date }}</td>
+            <td>{{ c.course_duration }}</td>
+            <td>{{ c.course_fee }}</td>
+            <td>{{ c.course_timings }}</td>
+            <td>{{ c.faculty_name }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock b1 %}

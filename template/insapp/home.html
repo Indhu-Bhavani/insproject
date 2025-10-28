@@ -1,0 +1,61 @@
+{% extends 'insapp/base.html' %}
+
+{% block b1 %}
+
+
+<section style="background: linear-gradient(to right, #007BFF, #00BFFF); color: #fff; padding: 80px 0; text-align: center;">
+    <h1 style="font-size: 50px; font-weight: bold;">Welcome to WebTech Institute of Technology</h1>
+    <p style="font-size: 22px; margin: 20px 0;">Providing Quality Education & Industry-Relevant IT Courses</p>
+    <a href="{% url 'contact' %}" style="background-color: #fff; color: #007BFF; padding: 12px 25px; border-radius: 5px; font-weight: bold; text-decoration: none;">Enroll Now</a>
+</section>
+
+
+<section style="padding: 60px 0; text-align: center; background-color: #f9f9f9;">
+    <h2>Why Choose WebTech Institute?</h2>
+    <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; margin-top: 30px;">
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 250px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Expert Faculty</h4>
+            <p>Experienced instructors with industry knowledge guiding your learning journey.</p>
+        </div>
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 250px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Hands-On Training</h4>
+            <p>Practical lab sessions and projects to make you industry-ready.</p>
+        </div>
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 250px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Career Support</h4>
+            <p>Placement assistance, resume building, and interview preparation.</p>
+        </div>
+    </div>
+</section>
+
+
+<section style="padding: 60px 0; text-align: center; background-color: #f0f8ff;">
+    <h2>Our Courses</h2>
+    <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 30px; margin-top: 30px;">
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 220px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Python Programming</h4>
+            <p>Learn from basics to advanced Python development.</p>
+        </div>
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 220px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Web Development</h4>
+            <p>HTML, CSS, JavaScript, Django & full-stack projects.</p>
+        </div>
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 220px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>Data Science</h4>
+            <p>Data analysis, machine learning, and visualization techniques.</p>
+        </div>
+        <div style="background: #fff; padding: 20px; border-radius: 10px; width: 220px; box-shadow: 0 0 10px rgba(0,0,0,0.1);">
+            <h4>AI & ML</h4>
+            <p>Artificial Intelligence, Deep Learning, and neural networks.</p>
+        </div>
+    </div>
+</section>
+
+
+<section style="padding: 60px 0; text-align: center;">
+    <h2>Start Your IT Career Today</h2>
+    <p>Join WebTech Institute and get expert guidance to achieve your career goals.</p>
+    <a href="{% url 'contact' %}" style="background-color: #007BFF; color: #fff; padding: 12px 25px; border-radius: 5px; font-weight: bold; text-decoration: none;">Contact Us</a>
+</section>
+
+{% endblock b1 %}

@@ -1,0 +1,35 @@
+{% extends 'insapp/base.html' %}
+{% load static %}
+{% block b1 %}
+<h1 class="text-center mt-3">Gallery Page</h1>
+
+<style>
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; 
+    margin-top: 20px;
+}
+
+.gallery-container img {
+    width: 250px;         
+    height: 300px;        
+    object-fit: cover;    
+    border-radius: 10px;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05); 
+}
+</style>
+
+<div class="gallery-container">
+    <img src="{% static 'images/webtech1.jpeg' %}" alt="Image 1">
+    <img src="{% static 'images/webtech2.jpeg' %}" alt="Image 2">
+    <img src="{% static 'images/webtech3.jpeg' %}" alt="Image 3">
+    <img src="{% static 'images/webtech4.jpeg' %}" alt="Image 4">
+</div>
+{% endblock b1 %}

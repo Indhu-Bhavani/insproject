@@ -1,0 +1,33 @@
+{% extends 'insapp/base.html' %}
+{% block b1 %}
+<h1 style="text-align:center; margin-bottom: 30px;">Feedback Page</h1>
+
+<form method='POST' style="max-width:600px; margin:auto;">
+    {% csrf_token %}
+    <label for="fname">Name</label><br>
+    <input type="text" id="fname" name="fname" class="form-control text-primary" required><br>
+
+    <label for="frating">Rating</label><br>
+    <input type="text" id="frating" name="frating" class="form-control text-primary" required><br>
+    
+    <label for="fcomment">Comment</label><br>
+    <input type="text" id="fcomment" name="fcomment" class="form-control text-primary" required><br>
+
+    <input type="submit" value="Submit" class="btn btn-success">
+    <input type="reset" value="Reset" class="btn btn-danger">
+</form> 
+
+<hr style="margin:40px 0;">
+
+<div style="max-width:700px; margin:auto;">
+{% for f in fd %}
+<div style="background:#f1f1f1; padding:15px; margin-bottom:20px; border-radius:8px; box-shadow:0 0 5px rgba(0,0,0,0.1);">
+    <p><b>Name:</b> {{f.name}}</p>
+    <p><b>Rating:</b> {{f.rating}}</p>
+    <p><b>Comment:</b> {{f.comment}}</p>
+    <p><b>Date:</b> {{f.date_now|date:"D, M d, Y, h:i a"}}</p>
+</div>
+{% endfor %}
+</div>
+
+{% endblock b1 %}
